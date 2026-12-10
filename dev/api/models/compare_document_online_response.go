@@ -33,19 +33,19 @@ import "io"
 // CompareDocumentOnlineResponse struct
 // Compares two documents.
 type CompareDocumentOnlineResponse struct {
-    // The REST response with a document description.
-    Model IDocumentResponse
+    // The REST response with a description of the document produced by the comparison.
+    Model ICompareDocumentResponse
 
 
     // The document after modification.
     Document map[string]io.Reader
 }
 
-func (obj *CompareDocumentOnlineResponse) GetModel() IDocumentResponse {
+func (obj *CompareDocumentOnlineResponse) GetModel() ICompareDocumentResponse {
     return obj.Model
 }
 
-func (obj *CompareDocumentOnlineResponse) SetModel(value IDocumentResponse) {
+func (obj *CompareDocumentOnlineResponse) SetModel(value ICompareDocumentResponse) {
     obj.Model = value
 }
 

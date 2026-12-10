@@ -565,10 +565,10 @@ func (a *WordsApiService) BuildReportOnline(ctx context.Context, data *models.Bu
 /* WordsApiService Compares two documents.
  * @param ctx context.Context for authentication, logging, tracing, etc.
  * @data operation request data.
-@return models.DocumentResponse*/
-func (a *WordsApiService) CompareDocument(ctx context.Context, data *models.CompareDocumentRequest) (models.DocumentResponse, *http.Response, error) {
+@return models.CompareDocumentResponse*/
+func (a *WordsApiService) CompareDocument(ctx context.Context, data *models.CompareDocumentRequest) (models.CompareDocumentResponse, *http.Response, error) {
     var (
-        successPayload models.DocumentResponse
+        successPayload models.CompareDocumentResponse
     )
 
     requestData, err := data.CreateRequestData();
