@@ -8,7 +8,7 @@ docker run --rm \
     --volume "$sdk_root:/sdk" --workdir /sdk \
     --env ClientId --env ClientSecret --env apiUrl \
     --env HOME=/tmp --env GOPATH=/tmp/go --env GOCACHE=/tmp/go-build \
-    golang:1.18.10 bash -c '
+    golang:1.26 bash -c '
         set -euo pipefail
         export PATH="/tmp/go/bin:$PATH"
         echo "{\"ClientId\":\"${ClientId:-}\",\"ClientSecret\":\"${ClientSecret:-}\",\"BaseUrl\":\"${apiUrl:-}\" }" > config.json
