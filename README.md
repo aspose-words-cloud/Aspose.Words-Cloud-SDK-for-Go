@@ -16,6 +16,11 @@ Feel free to explore the [Developer's Guide](https://docs.aspose.cloud/display/w
 - Add & remove watermarks and protection.
 - Read & write access to Document Object Model.
 
+## Enhancements in Version 27.1
+
+- Breaking change: the SDK now requires Go 1.26 or later ('go 1.26.0' in go.mod), the oldest Go release that still receives fixes.
+- Updated dependencies: golang.org/x/oauth2 v0.38.0 (includes the 2025 security fix from v0.27.0), github.com/stretchr/testify v1.12.1. The unused indirect dependencies golang.org/x/net, google.golang.org/appengine, github.com/golang/protobuf and gopkg.in/yaml.v2 were removed.
+
 ## Enhancements in Version 26.12
 
 - Added 'InsertDrawingObjectByReference' method to insert a drawing object with the image passed as 'FileReference': a storage path in the document folder or its subfolders, a public HTTP(S) URL, or a request part.
